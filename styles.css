@@ -109,6 +109,13 @@ html:not(.js) .boton-menu { display: none; }
 
 .fotos { display: flex; gap: 12px; margin-right: calc(var(--lado) * -1); padding-right: var(--lado); overflow-x: auto; scroll-snap-type: x mandatory; }
 .fotos img { flex: none; width: 270px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radio); scroll-snap-align: start; }
+.unidades { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 12px; }
+.unidad { display: flex; flex-direction: column; gap: 8px; }
+.unidad img { width: 100%; aspect-ratio: 8 / 7; object-fit: cover; border-radius: var(--radio); }
+.unidad h3 { font-size: 18px; }
+.unidad p { font-size: 16px; line-height: 1.4; }
+.consultar { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; margin-top: auto; border: 2px solid var(--borde); border-radius: var(--radio); font-weight: 700; text-decoration: none; }
+.consultar:active { background: var(--palido); }
 .cifras { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 20px; }
 .cifras div { display: flex; flex-direction: column; gap: 2px; }
 .cifra { font-size: 28px; line-height: 1.1; color: var(--azul); }
@@ -185,6 +192,9 @@ details p { margin: 0 0 18px; max-width: 42em; }
   .acciones { flex-direction: row; }
   .columnas { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
   .columnas--dos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .unidades { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 28px; }
+  .unidad h3 { font-size: 22px; }
+  .unidad p { font-size: 17px; }
   .cifras { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .pie__columnas { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .pedir { width: 520px; height: min(780px, 94dvh); margin: auto; border-radius: 14px; }
@@ -214,7 +224,7 @@ details p { margin: 0 0 18px; max-width: 42em; }
   .fotos img { width: 100%; }
   .cifra { font-size: 40px; }
   .boton--naranja:hover { background: var(--naranja-presionado); }
-  .boton--blanco:hover, .boton--borde:hover { background: var(--claro); }
+  .boton--blanco:hover, .boton--borde:hover, .consultar:hover { background: var(--claro); }
 }
 
 @media (min-width: 1500px) {

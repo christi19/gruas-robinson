@@ -38,3 +38,14 @@ Punto de retorno: `c107591d64a8053e84b8c9e1fa6c6f3ef898a179`, rama `codex/respal
 - Revisión independiente de código y captura de tableta: sin hallazgos adicionales. Sintaxis JavaScript y `git diff --check`: correctos.
 
 Próximo kaizen: confirmar con el negocio los modelos de las fotos unidad 01 y 03; sustituir la foto frontal Hino 500 por una vista de costado de mayor resolución que muestre su equipo.
+
+## Revisión del 26 de diciembre de 2026
+
+Medios sigue teniendo las mismas seis fotos. Al compararlas en detalle:
+
+- `grua-unidad-02`: el emblema dice **500**, no 300. Lleva el número 1017 en el costado.
+- `camion-grua-plataforma-isuzu-forward` y `grua-unidad-03` son, por los detalles visibles, **el mismo camión** (placa roja, emblema de toro en la puerta, guardabarros y defensa iguales). Van en una sola ficha. El modelo Isuzu Forward no se puede leer en ninguna de las dos.
+- `assets/grua-unidad-05.png` muestra una GMC azul y blanca distinta de las demás. Se agrega como unidad.
+- `transporte-de-buseta.png` muestra una cabina blanca con franja azul. No se puede saber si es otra unidad o una de las anteriores con otra pintura.
+
+Quedan seis fichas. **Por confirmar con el negocio:** que los dos Hino 500 sean camiones distintos, que la GMC siga en la flotilla y cuál es la séptima unidad.
