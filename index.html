@@ -14,8 +14,8 @@
     <link rel="preload" as="font" type="font/woff2" href="assets/fuentes/archivo-texto.woff2" crossorigin>
     <link rel="preload" as="image" href="assets/fotos/buseta-celular.webp" media="(max-width: 699px)" fetchpriority="high">
     <link rel="preload" as="image" href="assets/fotos/buseta-714.webp" imagesrcset="assets/fotos/buseta-420.webp 420w, assets/fotos/buseta-714.webp 714w" imagesizes="(min-width: 1000px) 50vw, 100vw" media="(min-width: 700px)" fetchpriority="high">
-    <link rel="stylesheet" href="styles.css?v=20261226">
-    <script src="script.js?v=20261226" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20261226c">
+    <script src="script.js?v=20261226c" defer></script>
     <meta property="og:type" content="website">
     <meta property="og:locale" content="es_CR">
     <meta property="og:site_name" content="Grúas Robinson">
@@ -186,14 +186,55 @@
       <section class="seccion" id="flotilla">
         <div class="ancho">
           <h2>Nuestra flotilla</h2>
-          <div class="fotos" tabindex="0" role="group" aria-label="Fotos de la flotilla">
-            <img src="assets/fotos/unidad-isuzu-elf-540.webp" width="540" height="674" loading="lazy" decoding="async" alt="Isuzu ELF de Grúas Robinson con equipo de trabajo amarillo sobre la plataforma">
-            <img src="assets/fotos/unidad-01-540.webp" width="540" height="676" loading="lazy" decoding="async" alt="Grúa de plataforma de Grúas Robinson vista de frente en un patio">
-            <img src="assets/fotos/unidad-03-540.webp" width="540" height="675" loading="lazy" decoding="async" alt="Grúa de Grúas Robinson con la plataforma metálica visible">
-            <img src="assets/fotos/unidad-02-360.webp" width="360" height="449" loading="lazy" decoding="async" alt="Camión Hino blanco de Grúas Robinson bajo techo">
+          <h3>Grúas de plataforma</h3>
+          <ul class="unidades">
+            <li class="unidad">
+              <img src="assets/fotos/flotilla-gmc.webp" width="480" height="400" loading="lazy" decoding="async" alt="Grúa de plataforma GMC azul y blanca con la plataforma inclinada">
+              <h4>GMC</h4>
+              <p>Azul y blanca, con plataforma.</p>
+              <a class="consultar" href="https://wa.me/50688111708?text=Hola%20Gr%C3%BAas%20Robinson%2C%20me%20interesa%20la%20GMC%20azul%20y%20blanca%20que%20vi%20en%20su%20sitio.%20%C2%BFEs%20adecuada%20para%20lo%20que%20necesito%20y%20tienen%20disponibilidad%3F%20%28Desde%20gruasrobinson.com%29" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp: GMC"><svg class="icono icono--lleno" aria-hidden="true"><use href="#i-wa"/></svg><span>Consultar</span></a>
+            </li>
+            <li class="unidad">
+              <img src="assets/fotos/flotilla-hino.webp" width="480" height="400" loading="lazy" decoding="async" alt="Grúa Hino blanca de Grúas Robinson bajo techo, vista de frente">
+              <h4>Hino</h4>
+              <p>Blanca, con rótulo Robinson.</p>
+              <a class="consultar" href="https://wa.me/50688111708?text=Hola%20Gr%C3%BAas%20Robinson%2C%20me%20interesa%20la%20Hino%20blanca%20que%20vi%20en%20su%20sitio.%20%C2%BFEs%20adecuada%20para%20lo%20que%20necesito%20y%20tienen%20disponibilidad%3F%20%28Desde%20gruasrobinson.com%29" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp: Hino"><svg class="icono icono--lleno" aria-hidden="true"><use href="#i-wa"/></svg><span>Consultar</span></a>
+            </li>
+            <li class="unidad">
+              <img src="assets/fotos/flotilla-isuzu-01.webp" width="480" height="400" loading="lazy" decoding="async" alt="Grúa Isuzu blanca de Grúas Robinson con equipo de trabajo amarillo sobre la plataforma">
+              <h4>Isuzu 01</h4>
+              <p>Blanca, con rótulo Robinson.</p>
+              <a class="consultar" href="https://wa.me/50688111708?text=Hola%20Gr%C3%BAas%20Robinson%2C%20me%20interesa%20la%20Isuzu%20con%20r%C3%B3tulo%20Robinson%20%28foto%20Isuzu%2001%29%20que%20vi%20en%20su%20sitio.%20%C2%BFEs%20adecuada%20para%20lo%20que%20necesito%20y%20tienen%20disponibilidad%3F%20%28Desde%20gruasrobinson.com%29" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp: Isuzu 01"><svg class="icono icono--lleno" aria-hidden="true"><use href="#i-wa"/></svg><span>Consultar</span></a>
+            </li>
+            <li class="unidad">
+              <img src="assets/fotos/flotilla-isuzu-02.webp" width="480" height="400" loading="lazy" decoding="async" alt="Grúa Isuzu blanca con la plataforma levantada, bajo techo">
+              <h4>Isuzu 02</h4>
+              <p>Blanca, con la plataforma levantada en la foto.</p>
+              <a class="consultar" href="https://wa.me/50688111708?text=Hola%20Gr%C3%BAas%20Robinson%2C%20me%20interesa%20la%20Isuzu%20blanca%20sin%20r%C3%B3tulo%20%28foto%20Isuzu%2002%29%20que%20vi%20en%20su%20sitio.%20%C2%BFEs%20adecuada%20para%20lo%20que%20necesito%20y%20tienen%20disponibilidad%3F%20%28Desde%20gruasrobinson.com%29" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp: Isuzu 02"><svg class="icono icono--lleno" aria-hidden="true"><use href="#i-wa"/></svg><span>Consultar</span></a>
+            </li>
+            <li class="unidad">
+              <img src="assets/fotos/flotilla-ud-01.webp" width="480" height="400" loading="lazy" decoding="async" alt="Grúa de plataforma UD blanca de Grúas Robinson con defensa blanca, estacionada en la calle">
+              <h4>UD 01</h4>
+              <p>Blanca, con defensa blanca.</p>
+              <a class="consultar" href="https://wa.me/50688111708?text=Hola%20Gr%C3%BAas%20Robinson%2C%20me%20interesa%20la%20UD%20de%20defensa%20blanca%20%28foto%20UD%2001%29%20que%20vi%20en%20su%20sitio.%20%C2%BFEs%20adecuada%20para%20lo%20que%20necesito%20y%20tienen%20disponibilidad%3F%20%28Desde%20gruasrobinson.com%29" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp: UD 01"><svg class="icono icono--lleno" aria-hidden="true"><use href="#i-wa"/></svg><span>Consultar</span></a>
+            </li>
+            <li class="unidad">
+              <img src="assets/fotos/flotilla-ud-02.webp" width="480" height="400" loading="lazy" decoding="async" alt="Grúa de plataforma UD blanca de Grúas Robinson con defensa negra, vista de frente">
+              <h4>UD 02</h4>
+              <p>Blanca, con defensa negra.</p>
+              <a class="consultar" href="https://wa.me/50688111708?text=Hola%20Gr%C3%BAas%20Robinson%2C%20me%20interesa%20la%20UD%20de%20defensa%20negra%20%28foto%20UD%2002%29%20que%20vi%20en%20su%20sitio.%20%C2%BFEs%20adecuada%20para%20lo%20que%20necesito%20y%20tienen%20disponibilidad%3F%20%28Desde%20gruasrobinson.com%29" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp: UD 02"><svg class="icono icono--lleno" aria-hidden="true"><use href="#i-wa"/></svg><span>Consultar</span></a>
+            </li>
+          </ul>
+          <p class="lectura">Asignamos la grúa según el peso, las medidas, el lugar y la disponibilidad.</p>
+          <h3>Unidad de asistencia</h3>
+          <div class="unidad unidad--asistencia">
+            <img src="assets/fotos/flotilla-hilux.webp" width="640" height="533" loading="lazy" decoding="async" alt="Toyota Hilux blanca de doble cabina, unidad de asistencia">
+            <h4>Toyota Hilux 2020</h4>
+            <p>Pick-up de asistencia. No es una grúa de plataforma.</p>
+            <a class="consultar" href="https://wa.me/50688111708?text=Hola%20Gr%C3%BAas%20Robinson%2C%20me%20interesa%20la%20unidad%20de%20asistencia%20Toyota%20Hilux%20que%20vi%20en%20su%20sitio.%20%C2%BFEs%20adecuada%20para%20lo%20que%20necesito%20y%20tienen%20disponibilidad%3F%20%28Desde%20gruasrobinson.com%29" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp: Toyota Hilux 2020, unidad de asistencia"><svg class="icono icono--lleno" aria-hidden="true"><use href="#i-wa"/></svg><span>Consultar</span></a>
           </div>
           <div class="cifras">
-            <div><strong class="cifra">7 grúas</strong><span>Flotilla propia</span></div>
+            <div><strong class="cifra">Propia</strong><span>Flotilla de plataforma</span></div>
             <div><strong class="cifra">15 años</strong><span>De experiencia en ruta</span></div>
             <div><strong class="cifra">24/7</strong><span>Todos los días del año</span></div>
             <div><strong class="cifra">Seguros</strong><span>Coordinamos con aseguradoras</span></div>
