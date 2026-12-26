@@ -39,13 +39,18 @@ Punto de retorno: `c107591d64a8053e84b8c9e1fa6c6f3ef898a179`, rama `codex/respal
 
 Próximo kaizen: confirmar con el negocio los modelos de las fotos unidad 01 y 03; sustituir la foto frontal Hino 500 por una vista de costado de mayor resolución que muestre su equipo.
 
-## Revisión del 26 de diciembre de 2026
+## Actualización del 26 de diciembre de 2026: fotos del CRM
 
-Medios sigue teniendo las mismas seis fotos. Al compararlas en detalle:
+Esta sección reemplaza la tabla de arriba. Fuente: carpeta `flotilla-verificada-2026-12-26` del proyecto `gruasrobinson-com` en Medios. En `assets/fotos/flotilla-*.webp` hay copias recortadas y livianas; los originales no se tocaron.
 
-- `grua-unidad-02`: el emblema dice **500**, no 300. Lleva el número 1017 en el costado.
-- `camion-grua-plataforma-isuzu-forward` y `grua-unidad-03` son, por los detalles visibles, **el mismo camión** (placa roja, emblema de toro en la puerta, guardabarros y defensa iguales). Van en una sola ficha. El modelo Isuzu Forward no se puede leer en ninguna de las dos.
-- `assets/grua-unidad-05.png` muestra una GMC azul y blanca distinta de las demás. Se agrega como unidad.
-- `transporte-de-buseta.png` muestra una cabina blanca con franja azul. No se puede saber si es otra unidad o una de las anteriores con otra pintura.
+| Ficha | Archivo de Medios | Lo que se ve en la foto |
+| --- | --- | --- |
+| GMC | gmc-grua-plataforma-894217 | Emblema GMC; placa lateral con 7500. |
+| Hino | hino-500-grua-plataforma-5d1d1a | Emblema Hino. El número 500 no se ve. |
+| Isuzu 01 | isuzu-nkr-2024-grua-plataforma-d3a988 | Emblemas Isuzu y ELF. El rótulo de la puerta no parece decir NKR. |
+| Isuzu 02 | isuzu-nkr-grua-plataforma-f2cfef | Emblema Isuzu. Modelo no visible. |
+| UD 01 | ud-grua-plataforma-01-dfb6bb | Defensa blanca. Marca no visible. |
+| UD 02 | ud-grua-plataforma-02-24c666 | Defensa negra. Marca no visible. |
+| Unidad de asistencia | toyota-hilux-unidad-de-asistencia-2020-c20c9e | Emblemas Toyota y Hilux. Año dado por Christian. |
 
-Quedan seis fichas. **Por confirmar con el negocio:** que los dos Hino 500 sean camiones distintos, que la GMC siga en la flotilla y cuál es la séptima unidad.
+Las dos Isuzu y las dos UD tienen placas y detalles distintos en las fotos: son cuatro camiones. El sitio no publica modelo, capacidad ni cantidad total de grúas hasta que el negocio lo confirme. Los números 01 y 02 son provisionales.
