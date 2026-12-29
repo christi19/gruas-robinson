@@ -150,3 +150,23 @@ if (pedir && typeof pedir.showModal === "function") {
     avanzar(1);
   }
 }
+
+
+/* 4. Accesos internos discretos. Si el navegador no admite dialog,
+   el enlace de Robinson conserva su destino al CRM. */
+const accesosInternos = document.getElementById("accesos-internos");
+const abrirAccesos = document.querySelector("[data-accesos-internos]");
+if (accesosInternos && abrirAccesos && typeof accesosInternos.showModal === "function") {
+  abrirAccesos.addEventListener("click", (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    if (!accesosInternos.open) accesosInternos.showModal();
+  });
+  accesosInternos.querySelector("[data-accesos-cerrar]").addEventListener("click", () => accesosInternos.close());
+  accesosInternos.addEventListener("click", (e) => {
+    if (e.target !== accesosInternos) return;
+    const rect = accesosInternos.getBoundingClientRect();
+    if (e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom) accesosInternos.close();
+  });
+  accesosInternos.addEventListener("close", () => abrirAccesos.focus({ preventScroll: true }));
+}

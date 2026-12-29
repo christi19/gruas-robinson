@@ -238,3 +238,17 @@ details p { margin: 0 0 18px; max-width: 42em; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+
+/* Ventana de acceso interno: fuera del pie, con estilo propio y blanco táctil. */
+.accesos-internos { width: min(440px, calc(100% - 32px)); max-height: calc(100% - 32px); padding: 22px; border: 1px solid var(--linea); border-radius: 16px; background: #fff; color: var(--texto); box-shadow: 0 20px 68px rgba(0, 16, 36, .32); overflow: auto; }
+.accesos-internos::backdrop { background: rgba(0, 16, 36, .64); }
+.accesos-internos__encabezado { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--linea); padding-bottom: 14px; margin-bottom: 16px; }
+.accesos-internos__encabezado h2 { font-size: 24px; color: var(--azul); }
+.accesos-internos__cerrar { flex: 0 0 44px; min-height: 44px; border: 1px solid var(--linea); border-radius: 10px; background: var(--palido); color: var(--azul); font-size: 24px; line-height: 1; cursor: pointer; }
+.accesos-internos__opciones { display: grid; gap: 12px; }
+.accesos-internos__opcion { position: relative; display: grid; gap: 3px; min-height: 72px; padding: 14px 48px 14px 16px; border-radius: 12px; border: 1px solid var(--linea); border-left: 4px solid var(--naranja); color: var(--azul); background: var(--palido); text-decoration: none; }
+.accesos-internos__opcion:hover, .accesos-internos__opcion:focus-visible { background: #E1EBF5; }
+.accesos-internos__opcion strong { font-size: 17px; line-height: 1.3; }
+.accesos-internos__opcion span:not(.accesos-internos__flecha) { font-size: 14px; }
+.accesos-internos__flecha { align-self: center; position: absolute; right: 16px; color: var(--naranja-presionado); font-size: 23px; font-weight: 700; }
